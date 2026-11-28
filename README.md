@@ -16,9 +16,9 @@ For the NeoPixels, put a 1000 µF capacitor across the power leads and a 300–5
 
 ## How it works
 
-Every 250 ms the sketch averages two distance readings and lights LEDs in proportion to the distance within the current 100-unit band. The colour shows which band it is in:
+Every 250 ms the sketch averages two distance readings and lights LEDs in proportion to the distance within the current 100 cm band. The colour shows which band it is in:
 
-| Distance | Colour |
+| Distance (cm) | Colour |
 |----------|--------|
 | 0–100 | Red |
 | 100–200 | Green |
@@ -26,8 +26,6 @@ Every 250 ms the sketch averages two distance readings and lights LEDs in propor
 | > 300 | White |
 
 The distance and the number of lit pixels are also printed to serial at 115200 baud.
-
-> **Note:** as in ESP_Distance, the conversion multiplies by `0.393701`, so the value is really in inches, even though it is labelled `cm`.
 
 ## Build
 

@@ -64,7 +64,7 @@ double getDistance()
 	digitalWrite(TRIGGER_PIN, LOW); // after sending pulse wating to receive signals   
 	duration = pulseIn(ECHO_PIN, HIGH); // calculating time   
 
-	distance = ((duration / 2) / 29.1) *  0.393701;
+	distance = (duration / 2) / 29.1; // microseconds -> cm
 	return distance;
 }
 
